@@ -1,10 +1,114 @@
+<!DOCTYPE html>
 <html>
 <head>
-<title>Panel Test</title>
+<title>Pterodactyl Panel UI Test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0f172a;
+color:white;
+}
+
+.sidebar{
+position:fixed;
+width:220px;
+height:100%;
+background:#020617;
+padding-top:20px;
+}
+
+.sidebar h2{
+text-align:center;
+color:#22c55e;
+}
+
+.sidebar a{
+display:block;
+padding:12px;
+color:#cbd5f5;
+text-decoration:none;
+}
+
+.sidebar a:hover{
+background:#1e293b;
+}
+
+.main{
+margin-left:220px;
+padding:20px;
+}
+
+.card{
+background:#020617;
+padding:20px;
+border-radius:10px;
+margin-bottom:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+
+.topbar{
+background:#020617;
+padding:12px;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.button{
+background:#22c55e;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+color:white;
+cursor:pointer;
+}
+
+.button:hover{
+background:#16a34a;
+}
+</style>
 </head>
 
-<body style="background:#111;color:white;font-family:sans-serif;text-align:center;">
-<h1>Pterodactyl Panel UI Test ✅</h1>
-<p>If you see this, hosting works!</p>
+<body>
+
+<div class="sidebar">
+<h2>🦅 Panel</h2>
+<a href="#">Overview</a>
+<a href="#">Servers</a>
+<a href="#">Nodes</a>
+<a href="#">Users</a>
+<a href="#">Settings</a>
+</div>
+
+<div class="main">
+
+<div class="topbar">
+Welcome, Admin 👑
+</div>
+
+<div class="card">
+<h3>Server Status</h3>
+<p>Fake test server running...</p>
+<button class="button">Start</button>
+<button class="button">Stop</button>
+</div>
+
+<div class="card">
+<h3>Resource Usage</h3>
+<p>CPU: 25%</p>
+<p>RAM: 512MB / 1024MB</p>
+<p>Disk: 1GB / 5GB</p>
+</div>
+
+<div class="card">
+<h3>Console</h3>
+<p>> Server booted successfully...</p>
+<p>> Waiting for players...</p>
+</div>
+
+</div>
+
 </body>
 </html>
